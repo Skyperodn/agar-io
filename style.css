@@ -1,0 +1,72 @@
+body {
+    margin: 0;
+    overflow: hidden; /* Hide scrollbars */
+}
+
+canvas {
+    display: block;
+}
+
+#info {
+    position: absolute;
+    top: 10px;
+    width: 100%;
+    text-align: center;
+    z-index: 100;
+    display:block;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 24px;
+    text-shadow: 2px 2px 4px #000000;
+}
+
+#leaderboard {
+    position: absolute;
+    top: 50px;
+    right: 10px;
+    width: 200px;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    font-family: Arial, sans-serif;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+#leaderboard h2 {
+    margin-top: 0;
+    text-align: center;
+}
+
+#leaderboard ol {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+#game-over {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 20px;
+    border-radius: 10px;
+    display: none; /* Hidden by default */
+}
+
+#game-over h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+#restart-button {
+    padding: 10px 20px;
+    font-size: 20px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: #4CAF50;
+    color: white;
+}
